@@ -20,4 +20,6 @@ After completing the steps above, you can now observe that this kit is now avail
 ## Why permissions?
 Of course, why? First of all, this permission is not just a garbage thing to determine if this kit can be used by a player. The player must have the permission that was set in a kit to be able to use it. Hence, they cannot just willy-nilly uses all kits available.
 
+To be clear, the permission **IS NOT** `easykits.kit.[Kit Name]` but rather a `sw.internal.*`.
+
 Permission handler like this requires PurePerms plugin. However, in the future, support for EconomyAPI will be available soon.
